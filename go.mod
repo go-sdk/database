@@ -10,7 +10,7 @@ require (
 	github.com/redis/go-redis/v9 v9.24.1
 	github.com/rs/zerolog v1.35.1
 	github.com/shopspring/decimal v1.6.0
-	github.com/spf13/cast v1.10.0
+	github.com/spf13/cast v1.11.0
 	github.com/tidwall/gjson v1.21.3
 	gorm.io/cli/gorm v0.2.4
 	gorm.io/driver/mysql v1.6.0
